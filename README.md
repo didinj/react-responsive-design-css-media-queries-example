@@ -1,6 +1,6 @@
 # React Responsive Design with CSS Grid and Media Queries: Build Mobile-First Layouts
 
-Read the full tutorial [here]().
+Read the full tutorial [here](https://www.djamware.com/post/react-responsive-design-with-css-grid-and-media-queries-build-mobile-first-layouts#conclusion).
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
